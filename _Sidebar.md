@@ -1,1 +1,2 @@
 - [오픈 API 누구나 사용할 수 있는 지도](https://www.vworld.kr/dev/v4api.do)
+- [보건의료데이터](https://opendata.hira.or.kr/home.do)
