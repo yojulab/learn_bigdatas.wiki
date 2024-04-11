@@ -1,1 +1,1 @@
-Welcome to the learn_bigdata wiki!
+![https://logz.io/blog/hadoop-vs-spark/](https://dytvr9ot2sszz.cloudfront.net/wp-content/uploads/2018/02/Kafka-Hadoop-Spark-Architecture-1024x666.png)
